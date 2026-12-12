@@ -1,16 +1,13 @@
 #!/usr/bin/env python3
-"""Entry for make.fun "Restart Required to Update: The Honest One-Line Popup" bounty.
+"""Honest restart popup, assembled from its three beats."""
 
-Prints the entry text (one line, under the 199-character cap).
-"""
+POPUP_HEADLINE = "Restart Required to Install Updates"
+WORST_MOMENT = "— right now, with 40 unsaved tabs, a 3-hour download at 97%, and a meeting in 4 minutes."
+GOODBYE = "Sure. Let me just say goodbye to everything first."
 
-# The popup is built from its three beats, so the joke's shape is visible
-# in the code as well as in the line:
-#   - the demand: restart right now
-#   - the stakes: 40 unsaved tabs, a download at 97%, a meeting in 4 minutes
-#   - the surrender: saying goodbye to everything first
-DEMAND = "Restart Required to Install Updates"
-STAKES = "— right now, with 40 unsaved tabs, a 3-hour download at 97%, and a meeting in 4 minutes."
-SURRENDER = "Sure. Let me just say goodbye to everything first."
+def popup_line():
+    return " ".join([POPUP_HEADLINE, WORST_MOMENT, GOODBYE])
 
-print(f"{DEMAND} {STAKES} {SURRENDER}")
+
+if __name__ == "__main__":
+    print(popup_line())
